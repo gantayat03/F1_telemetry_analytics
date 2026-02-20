@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+sqlalchemy
+pydantic
+pytest
+nest-asyncio
+pandas
+matplotlib
+seaborn
